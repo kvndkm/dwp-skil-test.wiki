@@ -5,11 +5,9 @@
 * In home directory run the below command to install npm libraries
 >  npm install
 * Run either one of below commands to start the server
-> nodemon
-or
-> npm start
-* Open Swagger @ http://localhost:3000/api
-* If you set PORT environment variable and restart your app, then accordingly your own port can be used in the URL.
+> npm start 
+This command asks for the PORT that this app has to listen to on and starts the server on the given port
+* Open Swagger @ http://localhost:<Given PORT from the above command>/api
 
 ## Instructions to run app on Docker
 * Install Docker on your desktop and run below commands to perform docker build and run the application
